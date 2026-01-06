@@ -1,0 +1,654 @@
+/* html smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* #section1 {
+  background-color: rgb(0, 0, 0);
+} */
+
+
+/* sticky behaviour fr a div element  */
+.sticky {
+  position: sticky;
+  top: 0;
+  padding: 50px;
+  font-size: 20px;
+}
+
+
+#div_col_align_right{
+    text-align :right;
+}
+
+#div_col_padding_left{
+    padding-left: 30px;
+}
+
+#border_style{
+    border-style: solid;
+    border-color:yellowgreen  beige blue green;
+    border-width: medium;
+    border-radius: 15px;
+
+}
+
+#just_allign_text{
+    text-align: justify;
+}
+
+/* Profile Image formatting */
+#profile_img {
+    border-radius: 50%;
+    clip-path: circle(50%);
+    display: flex;
+    margin-left: 25%;
+
+
+  }
+
+
+#work_bg{
+  background-color: burlywood;
+}
+
+#body_bgcolor{
+    background-color:rgb(4, 57, 9);
+}
+
+
+#table_border_bottom{
+  /* border-color: white; */
+  border-bottom: 1px solid white;
+}
+
+
+#table_border_bottom_left{
+  /* border-color: white; */
+  border-bottom: 1px solid white;
+  border-left: 1px solid white;
+}
+
+
+#table_border_bottom_right{
+  /* border-color: white; */
+  border-bottom: 1px solid white;
+  border-right: 1px solid white;
+}
+
+
+#table_border_top_right{
+  /* border-color: white; */
+  border-top: 1px solid white;
+  border-right: 1px solid white;
+}
+
+
+#table_border_top{
+  /* border-color: white; */
+  border-top: 1px solid white;
+}
+
+#table_border_bottom_left_top{
+  /* border-color: white; */
+  border-bottom: 1px solid white;
+  border-left: 1px solid white;
+  border-top: 1px solid white;
+}
+
+
+
+/* skills div styling */
+#Exp{
+  background-color: darkgreen;
+  color:wheat;
+  font-size: 26px;
+  padding-left: 1%;
+}
+
+#sw_names_heading{
+  background-color: darkslategray;
+  color:whitesmoke;
+  font-size: 22px;
+  text-align: center;
+}
+
+#table_font{
+  font-size: 18px;
+  color:rgb(150, 10, 10)
+}
+
+/* cells formatting */
+tr:nth-child(even) {
+  background-color:teal
+}
+
+
+
+/* blur img page settings */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  .bg-image {
+    /* The image used */
+    background-image: url("../Images/Ankita Bhatnagar.JPG");
+    
+    /* Add the blur effect */
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    
+    /* Full height */
+    height: 100%; 
+    
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  /* Position text in the middle of the page/image */
+  .bg-text {
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0, 0.4); /* Black w/opacity/see-through */
+    color: white;
+    font-weight: bold;
+    border: 3px solid #f1f1f1;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 80%;
+    padding: 20px;
+    text-align: center;
+  }
+
+
+
+ 
+
+/* icons  and para of icons styling */
+#icons{
+    font-size:20px;
+    color:chocolate;
+    margin-inline-start: 25px;
+
+}
+
+#para{
+    font-size: 26px;
+    color:aqua;
+}
+
+
+/* flip card */
+.flip-card {
+  background-color: transparent;
+  width: 500px;
+  height: 300px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.flip-card-back {
+  background-color: #2980b9;
+  color: white;
+  transform: rotateY(180deg);
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+
+
+
+
+#header_sticky {
+  position: sticky;
+  top: 0;
+  padding: 10px 16px;
+  background: #555;
+  color: #f1f1f1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+  padding: 10px; /* Some padding */
+  text-align: center; /* Center text*/
+  background: #ddd; /* Grey background */
+}
+
+
+
+
+
+
+
+
+
+
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+  }
+  
+
+  
+  /* Increase the font size of the h1 element */
+  .header h1 {
+    font-size: 40px;
+  } */
+  
+
+  
+  /* Column container */
+  .row {  
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  /* Create two unequal columns that sits next to each other */
+  /* Sidebar/left column */
+  .side {
+    flex: 30%;
+    /* background-color: #f1f1f1; */
+    padding: 20px;
+  }
+  
+  /* Main column */
+  .main {   
+    flex: 70%;
+    background-color: white;
+    /* padding: 20px; */
+  }
+
+  
+  /* Fake image, just for this example */
+  .fakeimg {
+    /* background-color: #aaa; */
+
+    width: 100%;
+    padding: 20px;
+  }
+  
+  /* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+  @media screen and (max-width: 700px) {
+    .row {   
+      flex-direction: column;
+    }
+  }
+  
+  /* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+  @media screen and (max-width: 400px) {
+    .navbar a {
+      float: none;
+      width:100%;
+    }
+  }
+
+
+  
+
+
+/* Style the navigation bar */
+.navbar {
+  width: 100%;
+  background-color: #555;
+  overflow: auto;
+}
+#nav_sticky{
+  position: sticky;
+}
+/* Navbar links */
+.navbar a {
+  float: left;
+  /* text-align: center; */
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Navbar links on mouse-over */
+/* .navbar a:hover {
+  background-color: #000;
+} */
+
+/* Current/active navbar link */
+#active {
+  background-color: #04AA6D;
+}
+
+/* Add responsiveness - will automatically display the navbar vertically instead of horizontally on screens less than 500 pixels */
+@media screen and (max-width: 500px) {
+  .navbar a {
+    float: none;
+    display: block;
+  }
+}
+
+
+
+/* Style the links inside the sidenav */
+#mySidenav a {
+  position: fixed; /* Position them relative to the browser window */
+  right: -80px; /* Position them outside of the screen */
+  transition: 0.3s; /* Add transition on hover */
+  padding: 15px; /* 15px padding */
+  width: 100px; /* Set a specific width */
+  text-decoration: none; /* Remove underline */
+  font-size: 20px; /* Increase font size */
+  color: white; /* White text color */
+  border-radius: 0 5px 5px 0; /* Rounded corners on the top right and bottom right side */
+  transform: translateY(-10%);
+}
+
+#mySidenav a:hover {
+  right: 0; /* On mouse-over, make the elements appear as they should */
+}
+
+/* The about link: 20px from the top with a green background */
+#home {
+  top: 20px;
+  background-color: #04AA6D;
+}
+
+#tech {
+  top: 80px;
+  background-color: #2196F3; /* Blue */
+  /* width:25% */
+}
+
+#projects {
+  top: 140px;
+  background-color: #f44336; /* Red */
+}
+
+#contact {
+  top: 200px;
+  background-color: #555 /* Light Black */
+}
+
+
+/* Nav bar Chat GPT
+.navbar-hidden {
+  transform: translateY(-100%);
+  transition: transform 0.3s ease-in-out;
+}
+.navbar-visible {
+  transform: translateY(0);
+  transition: transform 0.3s ease-in-out;
+} */
+/* 
+.soft-skill-card {
+  border: 1px solid white;
+  background-color: transparent; /* remove white background */
+  /* color: white; 
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  transition: transform 0.3s;
+}
+
+.soft-skill-card:hover {
+  transform: scale(1.02);
+  border-color: #ccc;
+} */
+/* 
+----------------------------------------Flip card only-------------------- */
+/* Flip card container
+.flip-card_skills {
+  background-color: transparent;
+  width: 100%;
+  height: 200px;
+  perspective: 1000px;
+  margin-bottom: 1rem;
+  /* border: 1px solid white; 
+  border-radius: 0.5rem;
+  /* color: white; 
+  box-shadow: 0 0 8px rgba(255, 114, 114, 0.3);
+}
+
+/* Flip card inner wrapper 
+.flip-card_skills-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  border-radius: 0.5rem;
+  
+}
+
+/* Flip on hover 
+.flip-card_skills:hover .flip-card_skills-inner {
+  transform: rotateY(180deg);
+}
+
+/* Front and back sides *
+.flip-card_skills-front, .flip-card_skills-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari *
+  backface-visibility: hidden;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  font-size: 18px;
+}
+
+/* Front side *
+.flip-card_skills-front {
+  background-color: burlywood;
+  color: rgb(150, 10, 10);
+  border: 2px solid rgb(150, 10, 10);
+}
+
+/* Back side *
+.flip-card_skills-back {
+  background-color: burlywood;
+  color: rgb(150, 10, 10);
+  transform: rotateY(180deg);
+  font-style: italic;
+  font-size: 18px;
+  padding: 1rem;
+  border: 2px solid rgb(150, 10, 10); 
+  height: 150px;
+  
+
+} */
+/*----------------------------------------------- expanding grid  ------------------------*/
+/*----------------------------------------------- dynamic flip cards ------------------------*/
+/*----------------------------------------------- dynamic flip cards ------------------------*/
+.flip-card_skills {
+  background-color: transparent;
+  perspective: 1000px;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+/* Inner wrapper for 3D flip */
+.flip-card_skills-inner {
+  position: relative;
+  width: 100%;
+  /* Allow height to expand dynamically */
+  min-height: 100px;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+
+/* Flip on hover */
+.flip-card_skills:hover .flip-card_skills-inner {
+  transform: rotateY(180deg);
+}
+
+/* Front and back sides */
+.flip-card_skills-front,
+.flip-card_skills-back {
+  position: absolute;      /* Stack front/back */
+  width: 100%;
+  top: 0;
+  left: 0;
+  border-radius: 15px;
+  background-color: burlywood;
+  color: rgb(150, 10, 10);
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden; /* hides mirror text */
+}
+
+/* Back side */
+.flip-card_skills-back {
+  transform: rotateY(180deg);
+}
+
+/* Front side text */
+.flip-card_skills-front h5 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Back side text */
+.flip-card_skills-back p {
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0;
+}
+
+
+/* for navigation to home page*/
+.home-nav {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 1050; /* above everything */
+}
+
+.home-nav a {
+    color: white;
+    font-size: 1.8rem;
+    text-decoration: none;
+}
+
+.home-nav a:hover {
+    color: #0d6efd; /* Bootstrap blue */
+}
+
+/*padding for certificat cards and text style change */
+.cert-card {
+    margin-top: 20px;   /* space before the card */
+}
+
+.cert-title {
+    margin-top: 18%;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    color: #2980b9;   /* Muted green */
+
+}
+
+.cert-para {
+    margin-top: 5%;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    color: #162647;
+
+}
+
+
+
+/* details link formatting */
+a:link {
+    color: green;
+    background-color: transparent;
+    text-decoration: none;
+  }
+  a:visited {
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+  }
+  a:hover {
+    color: blueviolet;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+  a:active {
+    color: yellow;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+
+  
